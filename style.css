@@ -1,0 +1,113 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f4f7fa;
+    font-family: Arial, sans-serif;
+}
+
+.bell-wrapper {
+    position: relative;
+    cursor: pointer;
+    width: 70px;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.bell {
+    width: 55px;
+    transition: 0.3s ease;
+}
+
+
+.shake {
+    animation: shake 0.6s ease;
+}
+
+@keyframes shake {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    20% {
+        transform: rotate(15deg);
+    }
+
+    40% {
+        transform: rotate(-15deg);
+    }
+
+    60% {
+        transform: rotate(10deg);
+    }
+
+    80% {
+        transform: rotate(-10deg);
+    }
+
+    100% {
+        transform: rotate(0deg);
+    }
+}
+
+.badge {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    background: #e53935;
+    color: #fff;
+    width: 22px;
+    height: 22px;
+    font-size: 13px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform: scale(0);
+    animation: pop 0.3s forwards;
+}
+
+@keyframes pop {
+    0% {
+        transform: scale(0);
+    }
+
+    80% {
+        transform: scale(1.2);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+footer {
+    position: fixed;
+    bottom: 10px;
+    text-align: center;
+    color: black;
+    font-size: 18px;
+  }
+  
+  footer p {
+    margin-bottom: 10px;
+  }
+  .social-links {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+  
+  .social-links a {
+    color: black;
+    text-decoration: underline;
+    transition: color 0.3s ease;
+  }
+  
+  .social-links a:hover {
+    color: #ccc;
+  }
